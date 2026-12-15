@@ -32,6 +32,7 @@ Other workshops may be added to the series over time - check back regularly to s
 |[Introduction to OpenRefine](#openrefine-en)|November 24, 2026|
 |[Testing AI for Social Science and Humanities Research Using Chainforge](#ai-en)|December 3, 2026|
 |[Introduction to R and RStudio](#r-en)|January 12, 2027|
+|[Exploration et nettoyage de données avec OpenRefine](#cq-openrefine)|January 26, 2027|
 |[Getting started in Python](#python-en)|January 27, 2027|
 |[From keywords to meaning: analyzing texts with Python and open language models](#nlp-en)|March 3, 2027|
 |[How to deposit: Picking a data repository and preparing your data](#rdm-en)|March 16, 2027|
@@ -176,6 +177,36 @@ This session will not be recorded.
 [Register here!](https://engagedri-ca.zoom.us/meeting/register/wVpu-EITTDCeErdSp9IXMA)
 
 Instructor: [Maria Sigridur Finnsdottir](https://mariasfinnsdottir.ca/) is the Humanities and Social Sciences Specialist with the Digital Research Services team at the University of Alberta. She holds a PhD in Sociology awarded from the University of Toronto in 2024.  She is also the chair of the National Humanities and Social Sciences Team at the Digital Research Alliance of Canada. 
+
+[Back to the schedule](#page-top)
+
+
+[](){ #cq-openrefine}
+### Exploration et nettoyage de données avec OpenRefine
+
+- Date: **January 26, 2027** à 11am PT | 12pm ABT | 1pm ET | 2pm AT
+- Duration: 3 hours
+- Language of instruction: French
+
+*This workshop is hosted by [Calcul Québec](https://www.calculquebec.ca/)*
+
+Clean and organize your data without programming, with OpenRefine!
+
+Are you spending hours cleaning your data by hand? The open source software program OpenRefine allows you to clean your data effectively using a intuitive graphic user interface (GUI). This workshop will show you how to find typos and standardize formats, all while keeping a log of each change. 
+
+Workshop plan: 
+- Cleaning data with OpenRefine
+- Filters and facets
+- Common transformations
+- Identifying and correcting typos and incorrect entries
+- Using GREL (General Refine Expression Language)
+- Automating modifications
+- Reconciling data
+- Data cleaning with API
+
+[Register here!](https://www.eventbrite.com/e/inscription-exploration-et-nettoyage-de-donnees-avec-openrefine-en-ligne-dat101-2005792400063?aff=explora)
+
+Instructor: **Julie Faure-Lacroix** is an analyst with Calcul Québec affiliated with Laval University. 
 
 [Back to the schedule](#page-top)
 

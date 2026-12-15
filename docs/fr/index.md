@@ -34,6 +34,7 @@ Cliquez sur le titre de l'atelier pour accéder à sa description.
 |[Introduction to OpenRefine](#openrefine-en)|24 novembre 2026|
 |[Testing AI for Social Science and Humanities Research Using Chainforge](#ai-en)|3 decembre 2026|
 |[Introduction to R and RStudio](#r-en)|12 janvier 2027|
+|[Exploration et nettoyage de données avec OpenRefine](#cq-openrefine)|26 janvier 2027|
 |[Getting started in Python](#python-en)|27 janvier 2027|
 |[From keywords to meaning: analyzing texts with Python and open language models](#nlp-en)|3 mars 2027|
 |[How to deposit: Picking a data repository and preparing your data](#rdm-en)|16 mars 2027|
@@ -178,6 +179,34 @@ Cette session ne sera pas enregristré.
 [Inscrivez-vous ici](https://engagedri-ca.zoom.us/meeting/register/wVpu-EITTDCeErdSp9IXMA)
 
 Formatrice ou formateur: [Maria Sigridur Finnsdottir](https://mariasfinnsdottir.ca/) est spécialiste des sciences humaines et sociales au sein de l'équipe des services de recherche numérique de l'Université de l'Alberta. Elle a obtenu un doctorat en sociologie à l'Université de Toronto en 2024. Elle préside également l'équipe nationale SHS de l'Alliance de recherche numérique du Canada. 
+
+[Retour au programme](#page-top)
+
+[](){ #cq-openrefine}
+### Exploration et nettoyage de données avec OpenRefine
+- Date: **26 janvier 2027** à 11h PT | 12h ABT | 13h ET | 14h AT
+- Duration: 3 heures
+- Langue d'instruction: Français
+
+*Cet atelier est parrainé par [Calcul Québec](https://www.calculquebec.ca/)*
+
+Mettez de l'ordre dans vos données sans programmation, avec OpenRefine!
+
+Vous passez des heures à nettoyer vos données à la main? Le logiciel ouvert OpenRefine vous permet de le faire efficacement avec une interface graphique intuitive. Cette formation vous montre notamment comment détecter les erreurs de frappe et standardiser les formats, tout en gardant une trace de chaque modification.
+
+Plan:
+- Nettoyage de données avec OpenRefine
+- Filtres et "facetting"
+- Transformations communes
+- Identification et correction de mauvaises entrées et erreurs de frappe
+- Utilisation du langage GREL
+- Automatisation des modifications
+- Réconciliation des données
+- Bonification de données (API)
+
+Formatrice: **Julie Faure-Lacroix** est une analyste chez Calcul Québec affiliée à l'Université Laval. 
+
+[Inscrivez-vous ici](https://www.eventbrite.com/e/inscription-exploration-et-nettoyage-de-donnees-avec-openrefine-en-ligne-dat101-2005792400063?aff=explora)
 
 [Retour au programme](#page-top)
 
